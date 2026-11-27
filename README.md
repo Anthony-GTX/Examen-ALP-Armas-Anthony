@@ -1,6 +1,6 @@
 # Examen-ALP-Armas-Anthony
 Sistema AulaLogic: registro, consulta, reporte y persistencia de calificaciones (Java, consola).
-- Integrante(s): ______  | Variante: ____ (limite en `Estudiante.LIMITE_APROBACION`)
+- Integrante: Anthony Armas
 ## Compilar y ejecutar
 ```
 javac -d out src/*.java
