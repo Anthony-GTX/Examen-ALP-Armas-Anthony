@@ -1,2 +1,1 @@
-Coloca aquí una captura real de la ejecución del programa con el nombre `Ejecucion.png`.
-No se incluye una captura ficticia.
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/14658e21-b349-4045-bce1-95fafa1bc543" />
